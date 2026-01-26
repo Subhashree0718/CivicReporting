@@ -12,8 +12,8 @@ export default function GradientButton({ text, onPress }: Props) {
     <TouchableOpacity onPress={onPress} style={styles.container}>
       <LinearGradient
         colors={["#004aad", "#00aaff"]}
-        start={[0, 0]}
-        end={[1, 0]}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 0 }}
         style={styles.gradient}
       >
         <Text style={styles.text}>{text}</Text>

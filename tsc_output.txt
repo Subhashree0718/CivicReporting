@@ -1,0 +1,10 @@
+src/components/GradientButton.tsx(13,8): error TS2769: No overload matches this call.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'number[]' is missing the following properties from type '{ x: number; y: number; }': x, y
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'number[]' is missing the following properties from type '{ x: number; y: number; }': x, y
+src/screens/DraftsScreen.tsx(172,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type 'string' is not assignable to type 'ImageSourcePropType | undefined'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type 'string' is not assignable to type 'ImageSourcePropType | undefined'.

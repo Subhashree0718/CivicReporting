@@ -48,7 +48,7 @@ export default function HomeScreen() {
         priority: "Medium",
         status: "In Progress",
         date: "2 days ago",
-        image: require("../assets/Streetlight.jpg"), // make sure the file exists here
+        image: { uri: "https://via.placeholder.com/200x200?text=Streetlight" },
       },
       {
         id: "2",
@@ -57,7 +57,7 @@ export default function HomeScreen() {
         priority: "High",
         status: "Resolved",
         date: "5 days ago",
-        image: require("../assets/pothole.jpg"),
+        image: { uri: "https://via.placeholder.com/200x200?text=Pothole" },
       },
       {
         id: "3",
@@ -176,11 +176,6 @@ export default function HomeScreen() {
 
       <View style={styles.reportsHeader}>
         <Text style={styles.sectionTitle}>Recent Reports</Text>
-        <TouchableOpacity
-          onPress={() => navigation.navigate("AllReportsScreen")}
-        >
-          <Text style={styles.seeAll}>See All</Text>
-        </TouchableOpacity>
       </View>
 
       <FlatList

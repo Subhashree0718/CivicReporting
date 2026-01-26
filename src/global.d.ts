@@ -9,5 +9,15 @@ declare module "expo-linear-gradient" {
     locations?: number[];
   }
 
-  export class LinearGradient extends React.Component<LinearGradientProps> {}
+  export const LinearGradient: any;
+}
+
+namespace JSX {
+  type Element = any;
+  type IntrinsicElements = any;
+  type ElementClass = any;
+  type ElementAttributesProperty = any;
+  type ElementChildrenAttribute = any;
+  type IntrinsicAttributes = any;
+  type IntrinsicClassAttributes<T> = any;
 }
